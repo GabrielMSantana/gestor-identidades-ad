@@ -1,0 +1,12 @@
+# Padrão de código conferido no CI (python -m ruff check .)
+line-length = 130
+target-version = "py311"
+
+[lint]
+# E/W: estilo (PEP 8) · F: erros (import não usado, variável inexistente) · I: ordem dos imports
+# B: armadilhas comuns · UP: sintaxe moderna do Python
+select = ["E", "W", "F", "I", "B", "UP"]
+ignore = [
+    "E501",  # linhas longas de log e SQL são mais legíveis inteiras
+    "B007",  # variáveis de laço desempacotadas por clareza (tuplas das procedures)
+]
